@@ -1,4 +1,4 @@
-FROM node:8-alpine
+FROM node:8.17.0-alpine
 
 # For legacy version
 MAINTAINER "clark.duxin@gmail.com"
